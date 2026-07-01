@@ -1,0 +1,11 @@
+.verify {
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.verify h2 {
+  font-size: 28px;
+  color: tomato;
+}

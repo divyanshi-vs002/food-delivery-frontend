@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "outfit";
+  
+}
+HTML,body {
+  background: linear-gradient(
+    180deg,
+    #fff,
+    #fff7f5,
+    #fff
+    
+  );
+    overflow-x: hidden;
+  width: 100%;
+    scroll-behavior: smooth;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+#root,.app {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+   overflow-x: hidden;
+}
